@@ -12,12 +12,14 @@
   display: block;
   margin: 20px auto;
   box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
-}.site-logo {
+.site-logo {
   width: 90px;
   height: 90px;
-  object-fit: contain;
+  object-fit: cover;
   display: block;
   margin: 10px auto;
+  border-radius: 50%;
+}
 }.whatsapp-button {
   display: inline-block;
   background: #25D366;
